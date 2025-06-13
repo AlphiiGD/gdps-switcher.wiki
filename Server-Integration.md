@@ -4,7 +4,7 @@ GDPS Switcher can show a custom MOTD (Message of the Day) and icon for your serv
 To add this to your server, download [this](https://github.com/Kingminer7/gdps-switcher/archive/refs/heads/server-files.zip) and extract it into your server. \
 If you're updating existing integration, make sure that you add your configurations to the newer config file.
 
-MOTDs have a maximum of 60 characters so they fit into the text box - this does not take color tags into account though! \
+MOTDs have a maximum of 70 characters so they fit into the text box - this does not take color tags into account though! \
 You can also use color tags. 
 | Tag   | Color Code |
 |-------|-------------|
